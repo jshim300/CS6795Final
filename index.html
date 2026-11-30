@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interface Navigation Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interface Navigation Simulator</h1>
+
+  <div class="controls">
+    <label>Task <select id="task"></select></label>
+    <label>Menu size <select id="size"><option value="4">4 options</option><option value="12">12 options</option></select></label>
+    <label>Labels <select id="clarity"><option value="clear">Clear</option><option value="ambiguous">Ambiguous</option></select></label>
+    <button id="run">Run simulation</button>
+    <button id="shuffle">Shuffle menu</button>
+  </div>
+
+  <p id="goal"></p>
+  <div class="columns">
+    <section>
+      <h2>Account Dashboard</h2>
+      <p id="crumb"></p>
+      <div id="menu"></div>
+    </section>
+    <section>
+      <h2>Model processing</h2>
+      <p>Examined: <b id="examined"></b> | Incorrect: <b id="errors"></b> | Success: <b id="success"></b></p>
+      <ol id="log"></ol>
+    </section>
+  </div>
+
+  <h2>Evaluation</h2>
+  <p>5 tasks, 100 menu orders each, in all four conditions.</p>
+  <button id="evaluate">Run evaluation</button>
+  <div class="table"><table id="results"></table></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
